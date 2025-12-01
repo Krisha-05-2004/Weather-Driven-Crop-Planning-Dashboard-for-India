@@ -1,0 +1,672 @@
+state,district,rainfall_mm,temperature_c,humidity_percent,wind_speed_mps,cloud_cover_percent,pressure_hpa,api_status,error_msg
+andamannicobar,andaman&nicobarislands,0.0,33.04,54.0,2.58,99.0,1007.0,success,
+andamannicobar,nicobars,0.0,,,,,,no_main,city not found
+andamannicobar,north&middleandaman,0.0,2.49,94.0,4.21,71.0,1018.0,success,
+andamannicobar,southandaman,0.0,,,,,,no_main,city not found
+andhrapradesh,andhrapradesh,0.0,,,,,,no_main,city not found
+andhrapradesh,adilabad,0.0,26.04,50.0,3.14,1.0,1017.0,success,
+andhrapradesh,nizamabad,0.0,25.49,53.0,2.63,5.0,1017.0,success,
+andhrapradesh,karimnagar,0.0,25.61,54.0,2.64,18.0,1017.0,success,
+andhrapradesh,medak,0.0,25.45,51.0,2.76,77.0,1017.0,success,
+andhrapradesh,hyderabad,0.0,23.23,73.0,3.6,75.0,1017.0,success,
+andhrapradesh,rangareddy,0.0,,,,,,no_main,city not found
+andhrapradesh,mahbubnagar,0.0,24.25,51.0,3.97,100.0,1017.0,success,
+andhrapradesh,nalgonda,0.0,24.89,57.0,1.78,60.0,1017.0,success,
+andhrapradesh,warangal,0.0,24.99,59.0,1.57,41.0,1017.0,success,
+andhrapradesh,khammam,0.0,26.02,59.0,1.44,0.0,1017.0,success,
+andhrapradesh,srikakulam,0.0,26.21,55.0,3.32,28.0,1017.0,success,
+andhrapradesh,vizianagaram,0.0,26.36,52.0,3.39,19.0,1017.0,success,
+andhrapradesh,visakhapatnam,0.0,26.94,61.0,3.6,12.0,1017.0,success,
+andhrapradesh,eastgodavari,0.0,,,,,,no_main,city not found
+andhrapradesh,westgodavari,0.0,,,,,,no_main,city not found
+andhrapradesh,krishna,0.0,25.73,50.0,4.05,92.0,1017.0,success,
+andhrapradesh,guntur,0.0,26.38,64.0,2.95,37.0,1016.0,success,
+andhrapradesh,prakasam,0.0,,,,,,no_main,city not found
+andhrapradesh,sripottisriramulunellore,0.0,,,,,,no_main,city not found
+andhrapradesh,y.s.r.,0.0,,,,,,no_main,city not found
+andhrapradesh,kurnool,0.0,25.85,55.0,2.93,75.0,1017.0,success,
+andhrapradesh,anantapur,0.0,25.15,55.0,6.25,72.0,1017.0,success,
+andhrapradesh,chittoor,0.0,25.83,59.0,5.43,54.0,1016.0,success,
+arunachalpradesh,arunachalpradesh,0.0,,,,,,no_main,city not found
+arunachalpradesh,tawang,0.0,11.65,41.0,3.0,0.0,1019.0,success,
+arunachalpradesh,westkameng,0.0,,,,,,no_main,city not found
+arunachalpradesh,eastkameng,0.0,,,,,,no_main,city not found
+arunachalpradesh,papumpare,0.0,,,,,,no_main,city not found
+arunachalpradesh,uppersubansiri,0.0,,,,,,no_main,city not found
+arunachalpradesh,westsiang,0.0,,,,,,no_main,city not found
+arunachalpradesh,eastsiang,0.0,,,,,,no_main,city not found
+arunachalpradesh,uppersiang,0.0,,,,,,no_main,city not found
+arunachalpradesh,changlang,0.0,21.1,46.0,1.98,0.0,1018.0,success,
+arunachalpradesh,tirap,0.0,24.98,51.0,1.06,0.0,1018.0,success,
+arunachalpradesh,lowersubansiri,0.0,,,,,,no_main,city not found
+arunachalpradesh,kurungkumey,0.0,,,,,,no_main,city not found
+arunachalpradesh,dibangvalley,0.0,,,,,,no_main,city not found
+arunachalpradesh,lowerdibangvalley,0.0,,,,,,no_main,city not found
+arunachalpradesh,lohit,0.0,,,,,,no_main,city not found
+arunachalpradesh,anjaw,0.0,,,,,,no_main,city not found
+assam,assam,0.0,23.24,69.0,0.46,3.0,1018.0,success,
+assam,kokrajhar,0.0,24.43,53.0,3.58,2.0,1017.0,success,
+assam,dhubri,0.0,23.83,62.0,4.69,0.0,1018.0,success,
+assam,goalpara,0.0,24.25,59.0,3.7,0.0,1017.0,success,
+assam,barpeta,0.0,25.14,53.0,4.26,0.0,1017.0,success,
+assam,morigaon,0.0,24.6,57.0,3.24,0.0,1017.0,success,
+assam,nagaon,0.0,24.34,60.0,1.24,1.0,1018.0,success,
+assam,sonitpur,0.0,,,,,,no_main,city not found
+assam,lakhimpur,0.0,21.18,38.0,1.54,0.0,1020.0,success,
+assam,dhemaji,0.0,23.58,48.0,1.57,0.0,1018.0,success,
+assam,tinsukia,0.0,24.17,56.0,0.53,0.0,1018.0,success,
+assam,dibrugarh,0.0,24.03,57.0,3.09,0.0,1018.0,success,
+assam,sivasagar,0.0,,,,,,no_main,city not found
+assam,jorhat,0.0,23.37,63.0,2.44,0.0,1018.0,success,
+assam,golaghat,0.0,22.88,68.0,2.19,2.0,1018.0,success,
+assam,karbianglong,0.0,,,,,,no_main,city not found
+assam,dimahasao,0.0,,,,,,no_main,city not found
+assam,cachar,0.0,,,,,,no_main,city not found
+assam,karimganj,0.0,24.13,56.0,1.49,0.0,1016.0,success,
+assam,hailakandi,0.0,24.46,55.0,2.33,1.0,1016.0,success,
+assam,bongaigaon,0.0,24.45,53.0,3.52,2.0,1018.0,success,
+assam,chirang,0.0,,,,,,no_main,city not found
+assam,kamrup,0.0,,,,,,no_main,city not found
+assam,kamrupmetropolitan,0.0,,,,,,no_main,city not found
+assam,nalbari,0.0,25.92,49.0,4.52,1.0,1017.0,success,
+assam,baksa,0.0,,,,,,no_main,city not found
+assam,darrang,0.0,,,,,,no_main,city not found
+assam,udalguri,0.0,23.95,52.0,2.77,8.0,1018.0,success,
+bihar,bihar,0.0,23.33,32.0,2.6,1.0,1019.0,success,
+bihar,pashchimchamparan,0.0,,,,,,no_main,city not found
+bihar,purbachamparan,0.0,,,,,,no_main,city not found
+bihar,sheohar,0.0,22.41,44.0,1.97,0.0,1019.0,success,
+bihar,sitamarhi,0.0,22.69,49.0,1.94,0.0,1019.0,success,
+bihar,madhubani,0.0,23.34,48.0,2.44,1.0,1019.0,success,
+bihar,supaul,0.0,23.55,44.0,2.27,0.0,1018.0,success,
+bihar,araria,0.0,23.91,52.0,1.26,0.0,1018.0,success,
+bihar,kishanganj,0.0,23.95,53.0,1.51,0.0,1018.0,success,
+bihar,purnia,0.0,23.7,45.0,2.18,0.0,1018.0,success,
+bihar,katihar,0.0,23.49,43.0,2.48,0.0,1018.0,success,
+bihar,madhepura,0.0,23.66,43.0,2.35,0.0,1018.0,success,
+bihar,saharsa,0.0,23.64,43.0,2.5,0.0,1018.0,success,
+bihar,darbhanga,0.0,23.51,45.0,2.61,1.0,1019.0,success,
+bihar,muzaffarpur,0.0,23.03,34.0,2.29,1.0,1019.0,success,
+bihar,gopalganj,0.0,21.96,37.0,2.06,0.0,1019.0,success,
+bihar,siwan,0.0,22.11,34.0,2.22,3.0,1019.0,success,
+bihar,saran,0.0,,,,,,no_main,city not found
+bihar,vaishali,0.0,21.39,34.0,2.45,0.0,1020.0,success,
+bihar,samastipur,0.0,23.36,35.0,2.54,1.0,1019.0,success,
+bihar,begusarai,0.0,23.24,33.0,2.63,0.0,1019.0,success,
+bihar,khagaria,0.0,23.38,36.0,2.86,1.0,1019.0,success,
+bihar,bhagalpur,0.0,23.37,38.0,3.05,0.0,1018.0,success,
+bihar,banka,0.0,23.17,35.0,2.68,0.0,1019.0,success,
+bihar,munger,0.0,23.16,35.0,2.94,0.0,1019.0,success,
+bihar,lakhisarai,0.0,22.89,31.0,2.72,0.0,1019.0,success,
+bihar,sheikhpura,0.0,22.85,30.0,2.68,0.0,1019.0,success,
+bihar,nalanda,0.0,,,,,,no_main,city not found
+bihar,patna,0.0,19.96,56.0,2.06,0.0,1019.0,success,
+bihar,bhojpur,0.0,24.51,32.0,2.57,0.0,1018.0,success,
+bihar,buxar,0.0,22.41,31.0,2.41,0.0,1019.0,success,
+bihar,kaimur,0.0,,,,,,no_main,city not found
+bihar,rohtas,0.0,22.88,30.0,1.1,0.0,1019.0,success,
+bihar,aurangabad,0.0,25.05,57.0,1.03,3.0,1017.0,success,
+bihar,gaya,0.0,19.95,49.0,2.06,0.0,1019.0,success,
+bihar,nawada,0.0,22.1,32.0,2.28,0.0,1019.0,success,
+bihar,jamui,0.0,22.54,32.0,3.07,0.0,1019.0,success,
+bihar,jehanabad,0.0,22.56,30.0,2.62,0.0,1019.0,success,
+bihar,arwal,0.0,22.53,31.0,2.63,0.0,1019.0,success,
+chandigarh,chandigarh,0.0,19.64,36.0,1.13,0.0,1020.0,success,
+chhatissgarh,chhattisgarh,0.0,24.15,38.0,3.53,0.0,1018.0,success,
+chhatissgarh,koriya,0.0,,,,,,no_main,city not found
+chhatissgarh,surguja,0.0,,,,,,no_main,city not found
+chhatissgarh,jashpur,0.0,,,,,,no_main,city not found
+chhatissgarh,raigarh,0.0,24.43,32.0,2.11,0.0,1018.0,success,
+chhatissgarh,korba,0.0,24.07,34.0,3.29,0.0,1019.0,success,
+chhatissgarh,janjgir-champa,0.0,,,,,,no_main,city not found
+chhatissgarh,bilaspur,0.0,24.06,38.0,2.37,0.0,1018.0,success,
+chhatissgarh,kabeerdham,0.0,,,,,,no_main,city not found
+chhatissgarh,rajnandgaon,0.0,24.81,43.0,3.3,5.0,1018.0,success,
+chhatissgarh,durg,0.0,24.94,40.0,3.42,1.0,1018.0,success,
+chhatissgarh,raipur,0.0,23.08,43.0,3.09,1.0,1018.0,success,
+chhatissgarh,mahasamund,0.0,24.7,40.0,3.42,0.0,1018.0,success,
+chhatissgarh,dhamtari,0.0,24.81,43.0,3.35,0.0,1018.0,success,
+chhatissgarh,uttarbastarkanker,0.0,,,,,,no_main,city not found
+chhatissgarh,bastar,0.0,,,,,,no_main,city not found
+chhatissgarh,narayanpur,0.0,20.06,42.0,0.34,0.0,1020.0,success,
+chhatissgarh,dakshinbastardantewada,0.0,,,,,,no_main,city not found
+chhatissgarh,bijapur,0.0,25.37,47.0,5.32,72.0,1017.0,success,
+dadranagarhaveli,dadra&nagarhaveli,0.0,29.24,40.0,1.98,0.0,1015.0,success,
+damandiu,daman&diu,0.0,27.21,50.0,1.2,0.0,1015.0,success,
+damandiu,diu,0.0,27.11,45.0,2.6,0.0,1015.0,success,
+damandiu,daman,0.0,27.21,50.0,1.2,0.0,1015.0,success,
+delhi,nctofdelhi,0.0,,,,,,no_main,city not found
+delhi,northwest,0.0,,,,,,no_main,city not found
+delhi,north,0.0,,,,,,no_main,city not found
+delhi,northeast,0.0,,,,,,no_main,city not found
+delhi,east,0.0,,,,,,no_main,city not found
+delhi,newdelhi,0.0,,,,,,no_main,city not found
+delhi,central,0.0,,,,,,no_main,city not found
+delhi,west,0.0,,,,,,no_main,city not found
+delhi,southwest,0.0,,,,,,no_main,city not found
+delhi,south,0.0,,,,,,no_main,city not found
+goa,goa,0.0,29.56,47.0,3.97,81.0,1014.0,success,
+goa,northgoa,0.0,,,,,,no_main,city not found
+goa,southgoa,0.0,,,,,,no_main,city not found
+gujarat,gujarat,0.0,25.81,42.0,3.27,0.0,1016.0,success,
+gujarat,kachchh,0.0,,,,,,no_main,city not found
+gujarat,banaskantha,0.0,,,,,,no_main,city not found
+gujarat,patan,0.0,26.16,38.0,3.07,0.0,1016.0,success,
+gujarat,mahesana,0.0,25.55,43.0,3.75,0.0,1016.0,success,
+gujarat,sabarkantha,0.0,,,,,,no_main,city not found
+gujarat,gandhinagar,0.0,23.99,50.0,3.6,0.0,1016.0,success,
+gujarat,ahmadabad,0.0,23.02,49.0,3.09,0.0,1016.0,success,
+gujarat,surendranagar,0.0,26.02,40.0,3.12,0.0,1016.0,success,
+gujarat,rajkot,0.0,25.0,47.0,3.36,0.0,1016.0,success,
+gujarat,jamnagar,0.0,25.42,39.0,4.28,0.0,1016.0,success,
+gujarat,porbandar,0.0,26.12,37.0,3.3,0.0,1016.0,success,
+gujarat,junagadh,0.0,26.75,34.0,2.56,0.0,1016.0,success,
+gujarat,amreli,0.0,26.74,38.0,2.43,0.0,1016.0,success,
+gujarat,bhavnagar,0.0,25.72,51.0,3.5,1.0,1016.0,success,
+gujarat,anand,0.0,27.1,51.0,1.52,0.0,1015.0,success,
+gujarat,kheda,0.0,26.41,51.0,2.62,0.0,1016.0,success,
+gujarat,panchmahals,0.0,,,,,,no_main,city not found
+gujarat,dohad,0.0,27.76,45.0,4.96,3.0,1016.0,success,
+gujarat,vadodara,0.0,24.98,69.0,1.54,0.0,1015.0,success,
+gujarat,narmada,0.0,,,,,,no_main,city not found
+gujarat,bharuch,0.0,28.44,48.0,2.23,0.0,1015.0,success,
+gujarat,thedangs,0.0,,,,,,no_main,city not found
+gujarat,navsari,0.0,25.94,45.0,2.46,0.0,1015.0,success,
+gujarat,valsad,0.0,28.36,44.0,1.17,0.0,1015.0,success,
+gujarat,surat,0.0,25.99,69.0,1.03,0.0,1015.0,success,
+gujarat,tapi,0.0,,,,,,no_main,city not found
+haryana,haryana,0.0,20.75,17.0,0.76,0.0,1020.0,success,
+haryana,panchkula,0.0,19.98,36.0,1.23,0.0,1020.0,success,
+haryana,ambala,0.0,19.83,36.0,0.98,0.0,1020.0,success,
+haryana,yamunanagar,0.0,19.93,46.0,0.57,0.0,1020.0,success,
+haryana,kurukshetra,0.0,20.25,24.0,1.37,0.0,1020.0,success,
+haryana,kaithal,0.0,20.55,21.0,0.95,0.0,1020.0,success,
+haryana,karnal,0.0,20.28,22.0,1.39,0.0,1020.0,success,
+haryana,panipat,0.0,20.55,22.0,1.15,0.0,1020.0,success,
+haryana,sonipat,0.0,20.84,21.0,0.62,0.0,1020.0,success,
+haryana,jind,0.0,20.68,20.0,0.46,0.0,1020.0,success,
+haryana,fatehabad,0.0,20.65,17.0,0.9,0.0,1020.0,success,
+haryana,sirsa,0.0,20.78,15.0,1.34,0.0,1020.0,success,
+haryana,hisar,0.0,20.57,17.0,0.88,0.0,1020.0,success,
+haryana,bhiwani,0.0,20.73,16.0,0.75,0.0,1020.0,success,
+haryana,rohtak,0.0,20.89,19.0,0.47,0.0,1020.0,success,
+haryana,jhajjar,0.0,21.17,17.0,0.58,0.0,1020.0,success,
+haryana,mahendragarh,0.0,21.58,15.0,1.01,0.0,1020.0,success,
+haryana,rewari,0.0,21.33,17.0,0.4,0.0,1020.0,success,
+haryana,gurgaon,0.0,15.02,63.0,1.03,0.0,1020.0,success,
+haryana,mewat,0.0,,,,,,no_main,city not found
+haryana,faridabad,0.0,15.14,17.0,0.78,0.0,1020.0,success,
+haryana,palwal,0.0,21.76,20.0,0.42,0.0,1020.0,success,
+himachalpradesh,himachalpradesh,0.0,,,,,,no_main,city not found
+himachalpradesh,chamba,0.0,20.9,13.0,2.57,0.0,1020.0,success,
+himachalpradesh,kangra,0.0,18.04,29.0,1.6,0.0,1020.0,success,
+himachalpradesh,lahul&spiti,0.0,,,,,,no_main,city not found
+himachalpradesh,kullu,0.0,12.63,11.0,1.99,0.0,1020.0,success,
+himachalpradesh,mandi,0.0,17.05,14.0,1.26,0.0,1020.0,success,
+himachalpradesh,hamirpur,0.0,22.17,25.0,1.45,0.0,1020.0,success,
+himachalpradesh,una,0.0,27.73,41.0,2.54,0.0,1015.0,success,
+himachalpradesh,bilaspur,0.0,24.06,38.0,2.37,0.0,1018.0,success,
+himachalpradesh,solan,0.0,15.83,44.0,1.03,0.0,1020.0,success,
+himachalpradesh,sirmaur,0.0,21.69,30.0,2.84,2.0,1020.0,success,
+himachalpradesh,shimla,0.0,12.39,44.0,1.03,0.0,1020.0,success,
+himachalpradesh,kinnaur,0.0,,,,,,no_main,city not found
+jammukashmir,jammu&kashmir,0.0,19.01,19.0,0.38,0.0,1020.0,success,
+jammukashmir,kupwara,0.0,2.58,13.0,3.24,0.0,1023.0,success,
+jammukashmir,badgam,0.0,,,,,,no_main,city not found
+jammukashmir,leh,0.0,-5.12,17.0,3.8,0.0,1031.0,success,
+jammukashmir,kargil,0.0,-4.55,12.0,2.29,0.0,1030.0,success,
+jammukashmir,punch,0.0,18.46,14.0,0.57,0.0,1020.0,success,
+jammukashmir,rajouri,0.0,17.14,27.0,1.62,0.0,1020.0,success,
+jammukashmir,kathua,0.0,19.63,25.0,0.65,0.0,1020.0,success,
+jammukashmir,baramula,0.0,9.75,14.0,2.11,0.0,1026.0,success,
+jammukashmir,bandipore,0.0,,,,,,no_main,city not found
+jammukashmir,srinagar,0.0,7.86,17.0,1.18,0.0,1027.0,success,
+jammukashmir,ganderbal,0.0,,,,,,no_main,city not found
+jammukashmir,pulwama,0.0,6.75,22.0,0.69,0.0,1027.0,success,
+jammukashmir,shupiyan,0.0,7.48,22.0,2.58,0.0,1025.0,success,
+jammukashmir,anantnag,0.0,6.71,25.0,1.27,0.0,1027.0,success,
+jammukashmir,kulgam,0.0,8.06,23.0,2.66,0.0,1026.0,success,
+jammukashmir,doda,0.0,17.27,14.0,1.47,0.0,1021.0,success,
+jammukashmir,ramban,0.0,17.0,17.0,2.28,0.0,1021.0,success,
+jammukashmir,kishtwar,0.0,15.01,11.0,0.46,0.0,1021.0,success,
+jammukashmir,udhampur,0.0,18.64,16.0,0.86,0.0,1020.0,success,
+jammukashmir,reasi,0.0,20.99,16.0,1.48,0.0,1020.0,success,
+jammukashmir,jammu,0.0,19.01,19.0,0.38,0.0,1020.0,success,
+jammukashmir,samba,0.0,19.38,27.0,0.81,0.0,1020.0,success,
+jharkhand,jharkhand,0.0,22.66,26.0,2.9,0.0,1019.0,success,
+jharkhand,garhwa,0.0,21.34,34.0,0.49,0.0,1020.0,success,
+jharkhand,chatra,0.0,20.91,35.0,2.18,0.0,1020.0,success,
+jharkhand,kodarma,0.0,21.73,28.0,3.1,0.0,1019.0,success,
+jharkhand,giridih,0.0,22.64,27.0,3.93,0.0,1019.0,success,
+jharkhand,deoghar,0.0,22.59,31.0,3.87,0.0,1019.0,success,
+jharkhand,godda,0.0,22.87,40.0,2.97,0.0,1019.0,success,
+jharkhand,sahibganj,0.0,23.16,43.0,2.82,0.0,1018.0,success,
+jharkhand,pakur,0.0,24.43,37.0,3.51,0.0,1018.0,success,
+jharkhand,dhanbad,0.0,23.71,24.0,4.22,0.0,1018.0,success,
+jharkhand,bokaro,0.0,23.31,26.0,4.12,0.0,1019.0,success,
+jharkhand,lohardaga,0.0,20.3,29.0,3.4,0.0,1019.0,success,
+jharkhand,purbisinghbhum,0.0,,,,,,no_main,city not found
+jharkhand,palamu,0.0,,,,,,no_main,city not found
+jharkhand,latehar,0.0,21.28,33.0,2.09,0.0,1020.0,success,
+jharkhand,hazaribagh,0.0,20.32,30.0,3.61,0.0,1019.0,success,
+jharkhand,ramgarh,0.0,22.53,28.0,3.22,0.0,1019.0,success,
+jharkhand,dumka,0.0,23.66,35.0,4.22,0.0,1018.0,success,
+jharkhand,jamtara,0.0,23.86,27.0,4.32,0.0,1018.0,success,
+jharkhand,ranchi,0.0,19.06,37.0,3.6,0.0,1019.0,success,
+jharkhand,khunti,0.0,20.06,26.0,4.06,0.0,1019.0,success,
+jharkhand,gumla,0.0,20.94,29.0,3.77,0.0,1019.0,success,
+jharkhand,simdega,0.0,23.15,28.0,2.66,0.0,1018.0,success,
+jharkhand,pashchimisinghbhum,0.0,,,,,,no_main,city not found
+jharkhand,saraikela-kharsawan,0.0,,,,,,no_main,city not found
+karnataka,karnataka,0.0,22.82,56.0,4.48,99.0,1016.0,success,
+karnataka,belgaum,0.0,22.95,83.0,4.63,94.0,1016.0,success,
+karnataka,bagalkot,0.0,25.74,48.0,6.72,65.0,1016.0,success,
+karnataka,bijapur,0.0,25.37,47.0,5.32,72.0,1017.0,success,
+karnataka,bidar,0.0,24.18,49.0,3.93,17.0,1017.0,success,
+karnataka,raichur,0.0,24.97,52.0,3.39,100.0,1017.0,success,
+karnataka,koppal,0.0,24.24,59.0,6.66,79.0,1017.0,success,
+karnataka,gadag,0.0,24.61,48.0,7.72,94.0,1016.0,success,
+karnataka,dharwad,0.0,22.66,78.0,3.6,55.0,1016.0,success,
+karnataka,uttarakannada,0.0,,,,,,no_main,city not found
+karnataka,haveri,0.0,25.21,49.0,6.98,94.0,1016.0,success,
+karnataka,bellary,0.0,25.05,56.0,4.86,99.0,1017.0,success,
+karnataka,chitradurga,0.0,23.47,56.0,7.2,97.0,1016.0,success,
+karnataka,davanagere,0.0,25.01,51.0,6.55,89.0,1016.0,success,
+karnataka,shimoga,0.0,25.07,47.0,5.78,78.0,1016.0,success,
+karnataka,udupi,0.0,29.31,54.0,1.37,100.0,1013.0,success,
+karnataka,chikmagalur,0.0,21.16,56.0,4.69,95.0,1016.0,success,
+karnataka,tumkur,0.0,23.11,51.0,5.23,29.0,1016.0,success,
+karnataka,bangalore,0.0,20.4,74.0,10.28,40.0,1017.0,success,
+karnataka,mandya,0.0,23.12,61.0,5.85,97.0,1016.0,success,
+karnataka,hassan,0.0,21.79,56.0,5.35,95.0,1016.0,success,
+karnataka,dakshinakannada,0.0,,,,,,no_main,city not found
+karnataka,kodagu,0.0,,,,,,no_main,city not found
+karnataka,mysore,0.0,22.0,78.0,5.66,20.0,1016.0,success,
+karnataka,chamarajanagar,0.0,,,,,,no_main,city not found
+karnataka,gulbarga,0.0,25.13,48.0,4.03,59.0,1017.0,success,
+karnataka,yadgir,0.0,26.27,47.0,3.79,36.0,1017.0,success,
+karnataka,kolar,0.0,22.05,60.0,4.82,55.0,1017.0,success,
+karnataka,chikkaballapura,0.0,18.91,57.0,5.02,42.0,1017.0,success,
+karnataka,bangalorerural,0.0,,,,,,no_main,city not found
+karnataka,ramanagara,0.0,23.53,54.0,5.22,26.0,1016.0,success,
+kerala,kerala,0.0,28.82,59.0,0.5,99.0,1012.0,success,
+kerala,kasaragod,0.0,29.43,53.0,2.52,98.0,1013.0,success,
+kerala,kannur,0.0,28.89,57.0,2.75,83.0,1012.0,success,
+kerala,wayanad,0.0,,,,,,no_main,city not found
+kerala,kozhikode,0.0,27.65,63.0,0.7,86.0,1013.0,success,
+kerala,malappuram,0.0,28.09,69.0,2.57,20.0,1012.0,success,
+kerala,palakkad,0.0,27.99,89.0,6.01,92.0,1014.0,success,
+kerala,thrissur,0.0,28.38,62.0,3.86,95.0,1013.0,success,
+kerala,ernakulam,0.0,28.99,63.0,0.99,95.0,1012.0,success,
+kerala,idukki,0.0,24.95,57.0,1.13,97.0,1014.0,success,
+kerala,kottayam,0.0,29.7,62.0,0.89,96.0,1012.0,success,
+kerala,alappuzha,0.0,27.15,73.0,1.97,96.0,1012.0,success,
+kerala,pathanamthitta,0.0,28.8,63.0,0.32,99.0,1012.0,success,
+kerala,kollam,0.0,26.54,72.0,3.1,100.0,1012.0,success,
+kerala,thiruvananthapuram,0.0,27.99,78.0,2.06,75.0,1012.0,success,
+lakshadweep,lakshadweep,0.0,,,,,,no_main,city not found
+madhyapradesh,madhyapradesh,0.0,,,,,,no_main,city not found
+madhyapradesh,sheopur,0.0,22.94,26.0,3.06,5.0,1019.0,success,
+madhyapradesh,morena,0.0,20.99,23.0,1.65,0.0,1020.0,success,
+madhyapradesh,bhind,0.0,21.37,22.0,1.63,0.0,1020.0,success,
+madhyapradesh,gwalior,0.0,21.14,23.0,1.88,0.0,1020.0,success,
+madhyapradesh,datia,0.0,21.52,25.0,2.41,0.0,1020.0,success,
+madhyapradesh,shivpuri,0.0,21.19,26.0,3.06,0.0,1020.0,success,
+madhyapradesh,tikamgarh,0.0,22.74,26.0,3.32,3.0,1019.0,success,
+madhyapradesh,chhatarpur,0.0,22.4,27.0,2.79,3.0,1020.0,success,
+madhyapradesh,panna,0.0,21.92,26.0,2.66,2.0,1020.0,success,
+madhyapradesh,sagar,0.0,22.34,35.0,3.8,0.0,1019.0,success,
+madhyapradesh,damoh,0.0,22.58,33.0,3.28,0.0,1019.0,success,
+madhyapradesh,satna,0.0,22.39,26.0,2.74,0.0,1020.0,success,
+madhyapradesh,rewa,0.0,22.58,26.0,3.15,1.0,1019.0,success,
+madhyapradesh,umaria,0.0,22.08,36.0,2.41,0.0,1019.0,success,
+madhyapradesh,neemuch,0.0,,,,,,no_main,city not found
+madhyapradesh,mandsaur,0.0,23.59,43.0,3.99,31.0,1018.0,success,
+madhyapradesh,ratlam,0.0,25.71,49.0,3.48,10.0,1017.0,success,
+madhyapradesh,ujjain,0.0,24.98,47.0,3.29,1.0,1018.0,success,
+madhyapradesh,shajapur,0.0,23.69,44.0,3.27,0.0,1018.0,success,
+madhyapradesh,dewas,0.0,24.84,48.0,2.85,3.0,1018.0,success,
+madhyapradesh,dhar,0.0,26.18,49.0,3.6,4.0,1017.0,success,
+madhyapradesh,indore,0.0,25.1,65.0,3.09,40.0,1017.0,success,
+madhyapradesh,khargone,0.0,28.01,45.0,2.05,2.0,1016.0,success,
+madhyapradesh,barwani,0.0,28.91,43.0,3.79,4.0,1016.0,success,
+madhyapradesh,rajgarh,0.0,21.19,13.0,1.13,0.0,1020.0,success,
+madhyapradesh,vidisha,0.0,23.64,39.0,3.85,1.0,1018.0,success,
+madhyapradesh,bhopal,0.0,19.13,52.0,2.06,40.0,1018.0,success,
+madhyapradesh,sehore,0.0,20.15,44.0,3.34,1.0,1018.0,success,
+madhyapradesh,raisen,0.0,23.5,41.0,3.54,0.0,1018.0,success,
+madhyapradesh,betul,0.0,25.05,53.0,2.39,0.0,1018.0,success,
+madhyapradesh,harda,0.0,26.34,54.0,1.1,0.0,1017.0,success,
+madhyapradesh,hoshangabad,0.0,23.75,48.0,3.57,0.0,1018.0,success,
+madhyapradesh,katni,0.0,22.02,35.0,2.96,0.0,1019.0,success,
+madhyapradesh,jabalpur,0.0,21.47,60.0,2.06,40.0,1019.0,success,
+madhyapradesh,narsimhapur,0.0,23.33,41.0,3.59,0.0,1019.0,success,
+madhyapradesh,dindori,0.0,22.27,43.0,2.7,0.0,1019.0,success,
+madhyapradesh,mandla,0.0,23.98,42.0,2.18,0.0,1019.0,success,
+madhyapradesh,chhindwara,0.0,23.81,47.0,2.08,0.0,1018.0,success,
+madhyapradesh,seoni,0.0,23.23,48.0,2.88,0.0,1019.0,success,
+madhyapradesh,balaghat,0.0,25.24,49.0,0.67,0.0,1018.0,success,
+madhyapradesh,guna,0.0,22.63,33.0,3.73,0.0,1019.0,success,
+madhyapradesh,ashoknagar,0.0,22.06,32.0,3.97,1.0,1019.0,success,
+madhyapradesh,shahdol,0.0,21.32,38.0,1.85,0.0,1020.0,success,
+madhyapradesh,anuppur,0.0,21.62,38.0,1.98,0.0,1020.0,success,
+madhyapradesh,sidhi,0.0,22.51,28.0,2.96,0.0,1019.0,success,
+madhyapradesh,singrauli,0.0,21.13,31.0,1.69,0.0,1020.0,success,
+madhyapradesh,jhabua,0.0,27.89,44.0,5.63,0.0,1016.0,success,
+madhyapradesh,alirajpur,0.0,27.88,43.0,4.46,0.0,1016.0,success,
+madhyapradesh,khandwa,0.0,27.6,47.0,3.64,0.0,1017.0,success,
+madhyapradesh,burhanpur,0.0,27.46,49.0,3.12,0.0,1017.0,success,
+maharashtra,maharashtra,0.0,26.3,42.0,3.63,6.0,1017.0,success,
+maharashtra,nandurbar,0.0,29.72,35.0,4.71,3.0,1016.0,success,
+maharashtra,dhule,0.0,28.45,39.0,3.85,1.0,1016.0,success,
+maharashtra,jalgaon,0.0,28.25,43.0,3.53,0.0,1016.0,success,
+maharashtra,buldana,0.0,25.96,44.0,4.2,0.0,1017.0,success,
+maharashtra,akola,0.0,27.03,48.0,3.53,0.0,1017.0,success,
+maharashtra,washim,0.0,25.6,48.0,3.73,0.0,1017.0,success,
+maharashtra,amravati,0.0,26.39,50.0,3.29,0.0,1017.0,success,
+maharashtra,wardha,0.0,25.68,52.0,3.09,9.0,1018.0,success,
+maharashtra,nagpur,0.0,23.01,64.0,1.03,2.0,1018.0,success,
+maharashtra,bhandara,0.0,24.91,51.0,2.94,3.0,1018.0,success,
+maharashtra,gondiya,0.0,24.78,50.0,1.63,1.0,1018.0,success,
+maharashtra,gadchiroli,0.0,,,,,,no_main,city not found
+maharashtra,chandrapur,0.0,26.19,48.0,2.11,1.0,1017.0,success,
+maharashtra,yavatmal,0.0,25.26,50.0,3.3,2.0,1018.0,success,
+maharashtra,nanded,0.0,,,,,,no_main,city not found
+maharashtra,hingoli,0.0,25.98,49.0,3.15,3.0,1017.0,success,
+maharashtra,parbhani,0.0,25.84,49.0,3.23,6.0,1017.0,success,
+maharashtra,jalna,0.0,25.67,47.0,3.9,2.0,1017.0,success,
+maharashtra,aurangabad,0.0,25.05,57.0,1.03,3.0,1017.0,success,
+maharashtra,nashik,0.0,26.58,37.0,5.17,0.0,1016.0,success,
+maharashtra,thane,0.0,28.95,65.0,2.06,1.0,1015.0,success,
+maharashtra,mumbaisuburban,0.0,,,,,,no_main,city not found
+maharashtra,mumbai,0.0,28.99,65.0,2.06,2.0,1015.0,success,
+maharashtra,raigarh,0.0,24.43,32.0,2.11,0.0,1018.0,success,
+maharashtra,pune,0.0,25.22,52.0,3.84,26.0,1017.0,success,
+maharashtra,ahmadnagar,0.0,25.14,42.0,3.91,10.0,1017.0,success,
+maharashtra,bid,0.0,,,,,,no_main,city not found
+maharashtra,latur,0.0,25.07,45.0,3.96,49.0,1017.0,success,
+maharashtra,osmanabad,0.0,25.27,39.0,4.34,56.0,1017.0,success,
+maharashtra,solapur,0.0,26.15,42.0,3.92,44.0,1017.0,success,
+maharashtra,satara,0.0,23.78,49.0,3.21,32.0,1017.0,success,
+maharashtra,ratnagiri,0.0,29.05,50.0,4.43,31.0,1014.0,success,
+maharashtra,sindhudurg,0.0,,,,,,no_main,city not found
+maharashtra,kolhapur,0.0,25.06,56.0,5.08,95.0,1016.0,success,
+maharashtra,sangli,0.0,25.9,49.0,5.39,92.0,1016.0,success,
+manipur,manipur,0.0,18.59,37.0,1.13,0.0,1018.0,success,
+manipur,senapati,0.0,22.86,26.0,0.86,0.0,1018.0,success,
+manipur,tamenglong,0.0,,,,,,no_main,city not found
+manipur,churachandpur,0.0,20.55,50.0,1.48,6.0,1017.0,success,
+manipur,bishnupur,0.0,24.82,31.0,4.3,0.0,1018.0,success,
+manipur,thoubal,0.0,19.01,72.0,0.51,20.0,1018.0,success,
+manipur,imphalwest,0.0,,,,,,no_main,city not found
+manipur,imphaleast,0.0,,,,,,no_main,city not found
+manipur,ukhrul,0.0,,,,,,no_main,city not found
+manipur,chandel,0.0,22.16,51.0,1.06,4.0,1017.0,success,
+meghalaya,meghalaya,0.0,19.23,28.0,1.52,0.0,1018.0,success,
+meghalaya,westgarohills,0.0,,,,,,no_main,city not found
+meghalaya,eastgarohills,0.0,,,,,,no_main,city not found
+meghalaya,southgarohills,0.0,,,,,,no_main,city not found
+meghalaya,westkhasihills,0.0,,,,,,no_main,city not found
+meghalaya,ribhoi,0.0,,,,,,no_main,city not found
+meghalaya,eastkhasihills,0.0,,,,,,no_main,city not found
+meghalaya,jaintiahills,0.0,,,,,,no_main,city not found
+mizoram,mizoram,0.0,26.57,34.0,0.36,3.0,1016.0,success,
+mizoram,mamit,0.0,21.46,64.0,1.54,0.0,1016.0,success,
+mizoram,kolasib,0.0,23.51,45.0,1.06,0.0,1016.0,success,
+mizoram,aizawl,0.0,18.89,64.0,1.54,0.0,1016.0,success,
+mizoram,champhai,0.0,,,,,,no_main,city not found
+mizoram,serchhip,0.0,26.8,33.0,0.06,1.0,1016.0,success,
+mizoram,lunglei,0.0,25.76,37.0,0.84,1.0,1015.0,success,
+mizoram,lawngtlai,0.0,26.35,32.0,1.15,8.0,1015.0,success,
+mizoram,saiha,0.0,27.56,30.0,1.14,10.0,1015.0,success,
+nagaland,nagaland,0.0,22.88,41.0,1.55,0.0,1017.0,success,
+nagaland,mon,0.0,22.21,50.0,1.8,1.0,1018.0,success,
+nagaland,mokokchung,0.0,22.47,46.0,1.86,1.0,1018.0,success,
+nagaland,zunheboto,0.0,20.27,31.0,0.92,5.0,1018.0,success,
+nagaland,wokha,0.0,19.77,42.0,1.59,0.0,1017.0,success,
+nagaland,dimapur,0.0,23.21,62.0,2.14,2.0,1018.0,success,
+nagaland,phek,0.0,20.87,39.0,0.78,21.0,1018.0,success,
+nagaland,tuensang,0.0,21.63,32.0,1.48,0.0,1018.0,success,
+nagaland,longleng,0.0,21.68,45.0,1.86,0.0,1018.0,success,
+nagaland,kiphire,0.0,20.38,30.0,0.3,0.0,1018.0,success,
+nagaland,kohima,0.0,20.53,34.0,1.41,0.0,1018.0,success,
+nagaland,peren,0.0,,,,,,no_main,city not found
+odisha,odisha,0.0,24.88,38.0,2.27,0.0,1018.0,success,
+odisha,bargarh,0.0,24.82,32.0,3.42,0.0,1018.0,success,
+odisha,jharsuguda,0.0,22.06,49.0,3.6,0.0,1018.0,success,
+odisha,sambalpur,0.0,23.37,39.0,3.95,0.0,1018.0,success,
+odisha,debagarh,0.0,,,,,,no_main,city not found
+odisha,sundargarh,0.0,21.94,31.0,3.17,0.0,1019.0,success,
+odisha,kendujhar,0.0,,,,,,no_main,city not found
+odisha,mayurbhanj,0.0,,,,,,no_main,city not found
+odisha,baleshwar,0.0,24.8,32.0,5.33,1.0,1017.0,success,
+odisha,bhadrak,0.0,25.01,33.0,3.62,3.0,1017.0,success,
+odisha,kendrapara,0.0,25.35,34.0,5.34,1.0,1017.0,success,
+odisha,jagatsinghapur,0.0,25.19,34.0,5.09,16.0,1017.0,success,
+odisha,cuttack,0.0,23.1,36.0,3.36,5.0,1017.0,success,
+odisha,jajapur,0.0,25.03,33.0,3.87,4.0,1017.0,success,
+odisha,dhenkanal,0.0,24.79,43.0,1.9,7.0,1018.0,success,
+odisha,anugul,0.0,,,,,,no_main,city not found
+odisha,nayagarh,0.0,24.75,46.0,2.38,11.0,1018.0,success,
+odisha,khordha,0.0,23.69,65.0,3.66,6.0,1017.0,success,
+odisha,puri,0.0,24.94,40.0,4.92,16.0,1017.0,success,
+odisha,ganjam,0.0,25.17,53.0,3.54,24.0,1017.0,success,
+odisha,gajapati,0.0,23.31,83.0,4.63,99.0,1016.0,success,
+odisha,kandhamal,0.0,,,,,,no_main,city not found
+odisha,baudh,0.0,24.42,45.0,1.72,1.0,1018.0,success,
+odisha,subarnapur,0.0,24.76,39.0,2.4,0.0,1018.0,success,
+odisha,balangir,0.0,24.29,38.0,3.41,1.0,1018.0,success,
+odisha,nuapada,0.0,23.98,43.0,2.94,0.0,1018.0,success,
+odisha,kalahandi,0.0,,,,,,no_main,city not found
+odisha,rayagada,0.0,26.45,41.0,1.62,4.0,1017.0,success,
+odisha,nabarangapur,0.0,23.57,48.0,4.86,2.0,1017.0,success,
+odisha,koraput,0.0,23.36,42.0,3.46,4.0,1017.0,success,
+odisha,malkangiri,0.0,25.33,50.0,1.61,22.0,1017.0,success,
+puducherry,puducherry,0.0,27.22,83.0,4.12,75.0,1014.0,success,
+puducherry,yanam,0.0,28.47,55.0,3.12,65.0,1016.0,success,
+puducherry,mahe,0.0,29.35,57.0,1.4,80.0,1012.0,success,
+puducherry,karaikal,0.0,27.62,73.0,7.46,86.0,1014.0,success,
+punjab,punjab,0.0,20.51,19.0,0.94,0.0,1020.0,success,
+punjab,gurdaspur,0.0,,,,,,no_main,city not found
+punjab,kapurthala,0.0,19.97,22.0,0.86,0.0,1020.0,success,
+punjab,jalandhar,0.0,19.84,24.0,0.99,0.0,1020.0,success,
+punjab,hoshiarpur,0.0,19.86,35.0,0.86,0.0,1020.0,success,
+punjab,shahidbhagatsinghnagar,0.0,,,,,,no_main,city not found
+punjab,fatehgarhsahib,0.0,,,,,,no_main,city not found
+punjab,ludhiana,0.0,15.05,67.0,0.51,0.0,1020.0,success,
+punjab,moga,0.0,20.71,17.0,0.77,0.0,1020.0,success,
+punjab,firozpur,0.0,20.58,16.0,0.92,0.0,1020.0,success,
+punjab,muktsar,0.0,21.39,12.0,0.84,0.0,1020.0,success,
+punjab,faridkot,0.0,20.93,15.0,0.88,0.0,1020.0,success,
+punjab,bathinda,0.0,21.14,15.0,0.51,0.0,1020.0,success,
+punjab,mansa,0.0,20.66,17.0,0.52,0.0,1020.0,success,
+punjab,patiala,0.0,20.23,25.0,1.56,0.0,1020.0,success,
+punjab,amritsar,0.0,13.97,82.0,1.03,0.0,1020.0,success,
+punjab,tarntaran,0.0,,,,,,no_main,city not found
+punjab,rupnagar,0.0,19.75,34.0,0.83,0.0,1020.0,success,
+punjab,sahibzadaajitsinghnagar,0.0,,,,,,no_main,city not found
+punjab,sangrur,0.0,20.69,19.0,1.06,0.0,1020.0,success,
+punjab,barnala,0.0,20.7,18.0,0.98,0.0,1020.0,success,
+rajasthan,rajasthan,0.0,23.03,25.0,5.29,0.0,1018.0,success,
+rajasthan,ganganagar,0.0,21.15,13.0,1.63,0.0,1020.0,success,
+rajasthan,hanumangarh,0.0,20.74,13.0,1.36,0.0,1020.0,success,
+rajasthan,bikaner,0.0,21.86,12.0,3.41,0.0,1020.0,success,
+rajasthan,churu,0.0,21.41,13.0,1.52,0.0,1020.0,success,
+rajasthan,jhunjhunun,0.0,21.5,13.0,1.59,0.0,1020.0,success,
+rajasthan,alwar,0.0,20.85,18.0,1.23,0.0,1020.0,success,
+rajasthan,bharatpur,0.0,21.45,21.0,1.65,0.0,1020.0,success,
+rajasthan,dhaulpur,0.0,21.0,22.0,1.64,0.0,1020.0,success,
+rajasthan,karauli,0.0,21.75,20.0,2.53,0.0,1020.0,success,
+rajasthan,sawaimadhopur,0.0,,,,,,no_main,city not found
+rajasthan,dausa,0.0,21.13,20.0,1.96,0.0,1020.0,success,
+rajasthan,jaipur,0.0,17.62,39.0,2.57,20.0,1020.0,success,
+rajasthan,sikar,0.0,21.94,12.0,1.52,0.0,1020.0,success,
+rajasthan,nagaur,0.0,21.51,18.0,3.99,0.0,1019.0,success,
+rajasthan,jodhpur,0.0,22.46,25.0,5.26,0.0,1018.0,success,
+rajasthan,jaisalmer,0.0,22.28,13.0,4.09,0.0,1019.0,success,
+rajasthan,barmer,0.0,23.12,26.0,4.64,0.0,1018.0,success,
+rajasthan,jalor,0.0,23.43,37.0,2.04,0.0,1017.0,success,
+rajasthan,sirohi,0.0,23.89,37.0,1.68,0.0,1017.0,success,
+rajasthan,pali,0.0,24.11,29.0,4.89,0.0,1018.0,success,
+rajasthan,ajmer,0.0,20.76,23.0,4.21,0.0,1019.0,success,
+rajasthan,tonk,0.0,21.87,24.0,3.69,2.0,1019.0,success,
+rajasthan,bundi,0.0,21.85,29.0,3.68,22.0,1019.0,success,
+rajasthan,bhilwara,0.0,20.46,34.0,3.64,36.0,1019.0,success,
+rajasthan,rajsamand,0.0,19.86,40.0,2.76,27.0,1019.0,success,
+rajasthan,dungarpur,0.0,23.95,44.0,5.51,1.0,1017.0,success,
+rajasthan,banswara,0.0,27.59,47.0,3.39,21.0,1016.0,success,
+rajasthan,chittaurgarh,0.0,21.18,41.0,3.68,79.0,1019.0,success,
+rajasthan,kota,0.0,22.73,33.0,3.48,46.0,1019.0,success,
+rajasthan,baran,0.0,23.37,31.0,3.33,21.0,1019.0,success,
+rajasthan,jhalawar,0.0,23.17,34.0,3.85,18.0,1019.0,success,
+rajasthan,udaipur,0.0,18.5,43.0,3.19,18.0,1019.0,success,
+rajasthan,pratapgarh,0.0,23.83,44.0,5.04,14.0,1017.0,success,
+sikkim,sikkim,0.0,-3.0,42.0,1.98,0.0,1022.0,success,
+sikkim,northdistrict,0.0,,,,,,no_main,city not found
+sikkim,westdistrict,0.0,,,,,,no_main,city not found
+sikkim,southdistrict,0.0,,,,,,no_main,city not found
+sikkim,eastdistrict,0.0,,,,,,no_main,city not found
+tamilnadu,tamilnadu,0.0,25.33,71.0,1.93,73.0,1015.0,success,
+tamilnadu,thiruvallur,0.0,27.64,62.0,5.12,100.0,1015.0,success,
+tamilnadu,chennai,0.0,27.28,76.0,3.09,40.0,1015.0,success,
+tamilnadu,kancheepuram,0.0,,,,,,no_main,city not found
+tamilnadu,vellore,0.0,26.45,59.0,4.87,53.0,1016.0,success,
+tamilnadu,tiruvannamalai,0.0,25.06,66.0,5.46,75.0,1015.0,success,
+tamilnadu,viluppuram,0.0,,,,,,no_main,city not found
+tamilnadu,salem,0.0,26.11,57.0,4.12,40.0,1015.0,success,
+tamilnadu,namakkal,0.0,26.18,68.0,11.18,88.0,1015.0,success,
+tamilnadu,erode,0.0,26.31,68.0,4.48,91.0,1015.0,success,
+tamilnadu,thenilgiris,0.0,,,,,,no_main,city not found
+tamilnadu,dindigul,0.0,25.53,71.0,3.5,89.0,1015.0,success,
+tamilnadu,karur,0.0,25.71,70.0,1.61,71.0,1015.0,success,
+tamilnadu,tiruchirappalli,0.0,27.06,89.0,4.63,75.0,1014.0,success,
+tamilnadu,perambalur,0.0,27.42,76.0,6.05,84.0,1015.0,success,
+tamilnadu,ariyalur,0.0,27.75,76.0,1.34,88.0,1014.0,success,
+tamilnadu,cuddalore,0.0,27.21,71.0,6.89,100.0,1014.0,success,
+tamilnadu,nagapattinam,0.0,27.62,73.0,7.56,80.0,1013.0,success,
+tamilnadu,thiruvarur,0.0,27.51,74.0,6.66,87.0,1013.0,success,
+tamilnadu,thanjavur,0.0,27.76,85.0,1.34,90.0,1014.0,success,
+tamilnadu,pudukkottai,0.0,26.48,69.0,7.68,91.0,1014.0,success,
+tamilnadu,sivaganga,1.6,26.23,69.0,8.34,100.0,1013.0,success,
+tamilnadu,madurai,0.0,28.01,65.0,6.17,40.0,1014.0,success,
+tamilnadu,theni,0.0,26.03,71.0,2.93,92.0,1015.0,success,
+tamilnadu,virudhunagar,0.0,27.27,65.0,6.01,100.0,1013.0,success,
+tamilnadu,ramanathapuram,2.37,27.46,69.0,8.59,99.0,1013.0,success,
+tamilnadu,thoothukkudi,0.0,,,,,,no_main,city not found
+tamilnadu,tirunelveli,0.0,27.51,65.0,6.63,95.0,1013.0,success,
+tamilnadu,kanniyakumari,0.0,27.54,68.0,8.48,100.0,1012.0,success,
+tamilnadu,dharmapuri,0.0,23.8,69.0,3.66,75.0,1016.0,success,
+tamilnadu,krishnagiri,0.0,24.01,62.0,5.05,58.0,1016.0,success,
+tamilnadu,coimbatore,0.0,26.88,57.0,4.12,20.0,1015.0,success,
+tamilnadu,tiruppur,0.0,24.83,70.0,5.55,96.0,1015.0,success,
+tripura,tripura,0.0,26.35,48.0,1.67,5.0,1016.0,success,
+tripura,westtripura,0.0,,,,,,no_main,city not found
+tripura,southtripura,0.0,,,,,,no_main,city not found
+tripura,dhalai,0.0,,,,,,no_main,city not found
+tripura,northtripura,0.0,,,,,,no_main,city not found
+uttarakhand,uttarakhand,0.0,18.24,14.0,0.43,0.0,1020.0,success,
+uttarakhand,uttarkashi,0.0,16.25,15.0,2.13,0.0,1019.0,success,
+uttarakhand,chamoli,0.0,,,,,,no_main,city not found
+uttarakhand,rudraprayag,0.0,21.31,18.0,0.42,0.0,1020.0,success,
+uttarakhand,tehrigarhwal,0.0,,,,,,no_main,city not found
+uttarakhand,dehradun,0.0,19.92,35.0,1.92,0.0,1020.0,success,
+uttarakhand,garhwal,0.0,,,,,,no_main,city not found
+uttarakhand,pithoragarh,0.0,11.25,33.0,0.55,0.0,1021.0,success,
+uttarakhand,bageshwar,0.0,19.5,29.0,1.11,0.0,1020.0,success,
+uttarakhand,almora,0.0,18.29,30.0,0.65,0.0,1020.0,success,
+uttarakhand,champawat,0.0,14.22,31.0,0.4,0.0,1021.0,success,
+uttarakhand,nainital,0.0,9.23,39.0,1.74,0.0,1020.0,success,
+uttarakhand,udhamsinghnagar,0.0,,,,,,no_main,city not found
+uttarakhand,haridwar,0.0,19.68,34.0,1.09,0.0,1020.0,success,
+uttarpradesh,uttarpradesh,0.0,,,,,,no_main,city not found
+uttarpradesh,saharanpur,0.0,19.92,47.0,0.93,0.0,1020.0,success,
+uttarpradesh,muzaffarnagar,0.0,20.59,32.0,1.44,0.0,1020.0,success,
+uttarpradesh,bijnor,0.0,20.48,37.0,0.79,0.0,1020.0,success,
+uttarpradesh,moradabad,0.0,20.79,38.0,1.03,0.0,1020.0,success,
+uttarpradesh,rampur,0.0,20.78,42.0,0.87,0.0,1020.0,success,
+uttarpradesh,jyotibaphulenagar,0.0,,,,,,no_main,city not found
+uttarpradesh,meerut,0.0,20.72,26.0,1.1,0.0,1020.0,success,
+uttarpradesh,baghpat,0.0,20.84,22.0,0.85,0.0,1020.0,success,
+uttarpradesh,ghaziabad,0.0,21.41,19.0,0.96,0.0,1020.0,success,
+uttarpradesh,gautambuddhanagar,0.0,,,,,,no_main,city not found
+uttarpradesh,bulandshahr,0.0,21.48,22.0,1.04,0.0,1020.0,success,
+uttarpradesh,aligarh,0.0,21.52,24.0,1.0,0.0,1020.0,success,
+uttarpradesh,mahamayanagar,0.0,,,,,,no_main,city not found
+uttarpradesh,mathura,0.0,21.5,23.0,1.59,0.0,1020.0,success,
+uttarpradesh,agra,0.0,21.67,22.0,1.67,0.0,1020.0,success,
+uttarpradesh,firozabad,0.0,21.58,20.0,1.63,0.0,1020.0,success,
+uttarpradesh,mainpuri,0.0,21.43,24.0,1.5,0.0,1020.0,success,
+uttarpradesh,budaun,0.0,21.27,32.0,1.05,0.0,1020.0,success,
+uttarpradesh,bareilly,0.0,21.22,40.0,0.71,0.0,1020.0,success,
+uttarpradesh,pilibhit,0.0,21.07,47.0,0.19,0.0,1020.0,success,
+uttarpradesh,shahjahanpur,0.0,21.59,33.0,0.81,0.0,1020.0,success,
+uttarpradesh,kheri,0.0,21.21,37.0,1.59,0.0,1020.0,success,
+uttarpradesh,sitapur,0.0,21.5,30.0,1.52,0.0,1020.0,success,
+uttarpradesh,hardoi,0.0,21.52,26.0,1.09,0.0,1020.0,success,
+uttarpradesh,unnao,0.0,22.17,26.0,1.37,0.0,1020.0,success,
+uttarpradesh,lucknow,0.0,17.99,63.0,2.06,0.0,1020.0,success,
+uttarpradesh,raebareli,0.0,22.31,30.0,1.93,0.0,1020.0,success,
+uttarpradesh,farrukhabad,0.0,21.47,28.0,1.16,0.0,1020.0,success,
+uttarpradesh,kannauj,0.0,21.32,26.0,1.86,0.0,1020.0,success,
+uttarpradesh,etawah,0.0,21.59,22.0,1.86,0.0,1020.0,success,
+uttarpradesh,auraiya,0.0,21.5,25.0,1.82,0.0,1020.0,success,
+uttarpradesh,kanpurdehat,0.0,,,,,,no_main,city not found
+uttarpradesh,kanpurnagar,0.0,,,,,,no_main,city not found
+uttarpradesh,jalaun,0.0,21.95,24.0,1.4,0.0,1020.0,success,
+uttarpradesh,jhansi,0.0,22.0,25.0,2.74,0.0,1020.0,success,
+uttarpradesh,lalitpur,0.0,22.49,29.0,3.29,2.0,1019.0,success,
+uttarpradesh,hamirpur,0.0,22.17,25.0,1.45,0.0,1020.0,success,
+uttarpradesh,mahoba,0.0,22.23,26.0,2.41,4.0,1020.0,success,
+uttarpradesh,banda,0.0,22.13,28.0,1.81,1.0,1020.0,success,
+uttarpradesh,chitrakoot,0.0,22.03,31.0,1.86,3.0,1020.0,success,
+uttarpradesh,fatehpur,0.0,22.37,28.0,1.56,1.0,1020.0,success,
+uttarpradesh,pratapgarh,0.0,23.83,44.0,5.04,14.0,1017.0,success,
+uttarpradesh,kaushambi,0.0,15.13,17.0,0.85,0.0,1020.0,success,
+uttarpradesh,allahabad,0.0,22.44,31.0,1.98,2.0,1020.0,success,
+uttarpradesh,barabanki,0.0,22.22,34.0,2.09,0.0,1020.0,success,
+uttarpradesh,faizabad,0.0,22.0,39.0,2.39,0.0,1020.0,success,
+uttarpradesh,ambedkarnagar,0.0,,,,,,no_main,city not found
+uttarpradesh,sultanpur,0.0,21.1,34.0,2.27,1.0,1020.0,success,
+uttarpradesh,bahraich,0.0,21.56,42.0,2.25,0.0,1020.0,success,
+uttarpradesh,shrawasti,0.0,,,,,,no_main,city not found
+uttarpradesh,balrampur,0.0,21.6,45.0,1.86,0.0,1020.0,success,
+uttarpradesh,gonda,0.0,21.78,42.0,2.41,0.0,1020.0,success,
+uttarpradesh,siddharthnagar,0.0,,,,,,no_main,city not found
+uttarpradesh,basti,0.0,21.94,42.0,2.47,0.0,1020.0,success,
+uttarpradesh,santkabirnagar,0.0,,,,,,no_main,city not found
+uttarpradesh,mahrajganj,0.0,21.9,32.0,1.99,1.0,1019.0,success,
+uttarpradesh,gorakhpur,0.0,20.68,18.0,0.54,0.0,1020.0,success,
+uttarpradesh,kushinagar,0.0,22.11,41.0,1.3,0.0,1019.0,success,
+uttarpradesh,deoria,0.0,21.86,38.0,1.86,0.0,1019.0,success,
+uttarpradesh,azamgarh,0.0,21.83,31.0,2.13,1.0,1019.0,success,
+uttarpradesh,mau,0.0,21.96,31.0,2.19,9.0,1019.0,success,
+uttarpradesh,ballia,0.0,22.31,32.0,2.57,2.0,1019.0,success,
+uttarpradesh,jaunpur,0.0,22.2,29.0,2.31,2.0,1020.0,success,
+uttarpradesh,ghazipur,0.0,22.23,31.0,2.24,0.0,1019.0,success,
+uttarpradesh,chandauli,0.0,22.44,31.0,2.45,0.0,1019.0,success,
+uttarpradesh,varanasi,0.0,19.05,59.0,1.54,1.0,1020.0,success,
+uttarpradesh,santravidasnagar,0.0,,,,,,no_main,city not found
+uttarpradesh,mirzapur,0.0,22.42,30.0,2.51,1.0,1020.0,success,
+uttarpradesh,sonbhadra,0.0,,,,,,no_main,city not found
+uttarpradesh,etah,0.0,21.57,25.0,1.61,0.0,1020.0,success,
+uttarpradesh,kanshiramnagar,0.0,,,,,,no_main,city not found
+westbengal,westbengal,0.0,,,,,,no_main,city not found
+westbengal,darjiling,0.0,16.11,43.0,2.19,0.0,1019.0,success,
+westbengal,jalpaiguri,0.0,24.48,49.0,1.21,0.0,1018.0,success,
+westbengal,kochbihar,0.0,,,,,,no_main,city not found
+westbengal,uttardinajpur,0.0,,,,,,no_main,city not found
+westbengal,dakshindinajpur,0.0,,,,,,no_main,city not found
+westbengal,maldah,0.0,,,,,,no_main,city not found
+westbengal,murshidabad,0.0,24.98,36.0,3.97,0.0,1018.0,success,
+westbengal,birbhum,0.0,,,,,,no_main,city not found
+westbengal,barddhaman,0.0,24.61,32.0,3.91,0.0,1018.0,success,
+westbengal,nadia,0.0,,,,,,no_main,city not found
+westbengal,northtwentyfourparganas,0.0,,,,,,no_main,city not found
+westbengal,hugli,0.0,22.97,29.0,4.43,1.0,1017.0,success,
+westbengal,bankura,0.0,24.7,27.0,4.36,0.0,1018.0,success,
+westbengal,puruliya,0.0,23.75,24.0,4.13,0.0,1018.0,success,
+westbengal,haora,0.0,23.0,49.0,4.12,0.0,1017.0,success,
+westbengal,kolkata,0.0,22.97,46.0,4.12,0.0,1017.0,success,
+westbengal,southtwentyfourparganas,0.0,,,,,,no_main,city not found
+westbengal,paschimmedinipur,0.0,,,,,,no_main,city not found
+westbengal,purbamedinipur,0.0,,,,,,no_main,city not found

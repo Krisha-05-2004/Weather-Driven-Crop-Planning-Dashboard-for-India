@@ -1,0 +1,12 @@
+[33mbc31a5f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mrestore_main_working[m[33m, [m[1;31morigin/restore_main_working[m[33m)[m HEAD@{0}: commit: Restore files from dangling commit 527919b
+[33m47a2f01[m[33m ([m[1;31morigin/restore_from_remote[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32msafe-backup[m[33m, [m[1;32mrestore_from_remote[m[33m)[m HEAD@{1}: checkout: moving from restore_from_remote to restore_main_working
+[33m47a2f01[m[33m ([m[1;31morigin/restore_from_remote[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32msafe-backup[m[33m, [m[1;32mrestore_from_remote[m[33m)[m HEAD@{2}: checkout: moving from recovered_local to restore_from_remote
+[33m527919b[m[33m ([m[1;32mrecovered_local[m[33m)[m HEAD@{3}: checkout: moving from recovery-snapshot to recovered_local
+[33m991342c[m[33m ([m[1;32mrecovery-snapshot[m[33m)[m HEAD@{4}: commit: recovery snapshot (work in progress)
+[33m47a2f01[m[33m ([m[1;31morigin/restore_from_remote[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32msafe-backup[m[33m, [m[1;32mrestore_from_remote[m[33m)[m HEAD@{5}: checkout: moving from safe-backup to recovery-snapshot
+[33m47a2f01[m[33m ([m[1;31morigin/restore_from_remote[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32msafe-backup[m[33m, [m[1;32mrestore_from_remote[m[33m)[m HEAD@{6}: reset: moving to origin/main
+[33m527919b[m[33m ([m[1;32mrecovered_local[m[33m)[m HEAD@{7}: checkout: moving from 527919b9518b1716f5f61655153c8283cf728996 to safe-backup
+[33m527919b[m[33m ([m[1;32mrecovered_local[m[33m)[m HEAD@{8}: commit: Save local files - recovery commit
+[33m47a2f01[m[33m ([m[1;31morigin/restore_from_remote[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32msafe-backup[m[33m, [m[1;32mrestore_from_remote[m[33m)[m HEAD@{9}: pull --rebase origin main (start): checkout 47a2f01a1e2b0b2b5602043d7cc4fb100c5df150
+[33m5ad1874[m[33m ([m[1;32mmain[m[33m)[m HEAD@{10}: Branch: renamed refs/heads/master to refs/heads/main
+[33m5ad1874[m[33m ([m[1;32mmain[m[33m)[m HEAD@{12}: commit (initial): Initial project upload
